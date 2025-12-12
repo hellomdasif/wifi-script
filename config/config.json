@@ -1,0 +1,18 @@
+{
+  "postgres": {
+    "host": "93.127.172.250",
+    "port": 5432,
+    "user": "myuser",
+    "password": "mypassword",
+    "dbname": "mydatabase",
+    "table": "users",
+    "schema": "public",
+    "token_column": "token"
+  },
+  "scrape": {
+    "auth_token": "%2Bkn8Ztb2zopygKd4cpCOxXRk1Rud8%2BBFFSSlyA4tu6mfOjZmZ5wtFiZPhP16kqDy%2CnNM9ovMxw6%2BFy2B2PKeOs4QRgrKe9kcoh17N52%2F%2BZt6V3V7i6gBAKs37cb1Ti5w407zWmThwyBvPE%2FMKoZrLngHXgo93QucEB4oO63cO6gBBFQWgjV93zygqlMARGsrHBPKvM2ACkx4yNFXGhIpO5j0mqORpSArR7FeAqMYVmh78UVjZR3bw35T2R0dk%2BV6jMd%2BuEjc%2FUj2Lbn23rwsLffrgDQzS8zl%2B8QIKtHxraccClZ6dGmRyiHHONTt1%2BU6KUoNnY6RQA3%2FdBE6Oxo%2BEAa%2BCJhfkcqfUeFyrFatJgQMLrGHlczZ%2Blgo273CHKTVYgj%2Fh33T7o0IolxiFOXwaizjimvmszeHQ%2F%2BTuEK7kRWKZ373duMDPPGiGNL3GUBYKfbnJ%2FMjhonxbhTey590JCD%2FO1xgVhOsB%2Ft4AlANNNKbHibKdO01IeiyRWFLy1oOd8SprdRSIZZMJFQ%2FbiSk0qg%3D%3D",
+    "targets": {
+      "aryan": 4446774998
+    }
+  }
+}
